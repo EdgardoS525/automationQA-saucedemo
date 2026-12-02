@@ -1,0 +1,25 @@
+2026-11-15 23:46:13,226 INFO talento_tech - Iniciando prueba de login
+2026-11-15 23:46:13,760 INFO talento_tech - Pagina abierta correctamente
+2026-11-15 23:46:14,102 INFO talento_tech - Ingreso de credenciales
+2026-11-15 23:46:14,302 INFO talento_tech - Inicio de prueba de carrito
+2026-11-15 23:46:14,332 INFO talento_tech - Prueba de carrito correcta
+2026-11-15 23:46:18,122 INFO talento_tech - Iniciando prueba de login
+2026-11-15 23:46:18,123 INFO talento_tech - Iniciando prueba de inventario
+2026-11-15 23:46:18,628 INFO talento_tech - Pagina abierta correctamente
+2026-11-15 23:46:18,983 INFO talento_tech - Ingreso de credenciales
+2026-11-15 23:46:18,991 INFO talento_tech - Iniciando prueba de productos
+2026-11-15 23:46:19,145 INFO talento_tech - Prueba de productos correcta
+2026-11-15 23:46:19,167 INFO talento_tech - Prueba de menu
+2026-11-15 23:46:19,186 INFO talento_tech - Prueba de filtros
+2026-11-15 23:46:22,702 INFO talento_tech - Iniciando prueba de login
+2026-11-15 23:46:23,220 INFO talento_tech - Pagina abierta correctamente
+2026-11-15 23:46:23,566 INFO talento_tech - Ingreso de credenciales
+2026-11-15 23:46:23,655 INFO talento_tech - Login exitoso
+2026-11-15 23:46:27,216 INFO talento_tech - Iniciando prueba de login
+2026-11-15 23:46:27,756 INFO talento_tech - Pagina abierta correctamente
+2026-11-15 23:46:28,061 INFO talento_tech - Ingreso de credenciales
+2026-11-15 23:46:28,100 INFO talento_tech - Prueba de mensaje de error valida
+2026-11-15 23:46:31,610 INFO talento_tech - Iniciando prueba de login
+2026-11-15 23:46:32,119 INFO talento_tech - Pagina abierta correctamente
+2026-11-15 23:46:32,409 INFO talento_tech - Ingreso de credenciales
+2026-11-15 23:46:32,450 INFO talento_tech - Prueba de mensaje de error valida
