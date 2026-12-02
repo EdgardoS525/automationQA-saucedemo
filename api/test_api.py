@@ -61,4 +61,20 @@ def test_crear_usuario():
     assert data["email"] == usuario["email"]
     assert data["first_name"] == usuario["first_name"]
     assert data["last_name"] == usuario["last_name"]
- 
+
+def test_eliminar_usuario():
+    url = "https://reqres.in/api/users/2"
+
+    header = {
+        "x-api-key": "pub_eeeaade4c21da85cda07bef9b688725ae5796d2be74b5e4fee5e7f9e477e1899"
+    }
+
+    response = requests.delete(url,headers=header)
+    
+    assert response.status_code == 204
+    
+    assert "Content-Type" not in response.headers
+    
+    assert len(response.content) == 0
+    
+    assert response.elapsed.total_seconds() < 2
