@@ -26,7 +26,7 @@ jobs:
       - name: Ejecutar pruebas
         working-directory: "proyecto-final-automation-testing-[Edgardo-Silvero]"
         run: |
-          cd "proyecto-final-automation-testing-[Edgardo-Silvero]""
+          cd "proyecto-final-automation-testing-[Edgardo-Silvero]"
           python -m pytest -v
 
       - name: Guardar reporte como artefacto
